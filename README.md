@@ -1,6 +1,6 @@
 # E aí, meu nome é Kaique Moraes! 
 
-Gosto de resolver problemas complexos com tecnologia e criatividade, sem abrir mão dos dados e da metodologia.
+Gosto de resolver problemas complexos com tecnologia e criatividade, sem abrir mão de olhar os dados e pensar com metodologia.
 
 ## Meus interesses
 
